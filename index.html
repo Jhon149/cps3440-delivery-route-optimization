@@ -179,53 +179,9 @@
     </p>
 </section>
 
-<section id="algorithms">
-    <h2>Algorithms We Plan to Compare</h2>
+<section id="algorithms"><h2>Algorithms and routing model</h2><p>Dijkstra computes shortest road-network distances between stops. Three tour-ordering strategies share that distance matrix and return to the starting stop.</p><div class="cards"><div class="card"><h3>Fixed-order baseline</h3><p>Visits stops in input order. O(k) time.</p></div><div class="card"><h3>Greedy Nearest Neighbor</h3><p>Selects the closest unvisited stop. O(k²) time.</p></div><div class="card"><h3>2-opt TSP heuristic</h3><p>Improves the greedy tour by reversing segments when distance decreases. O(k³) worst-case time per pass in our implementation, capped at 100 passes.</p></div></div><p>Dijkstra uses a priority queue and nonnegative Haversine edge weights. The shared matrix uses O(k²) space. Exact TSP is NP-hard; these heuristics do not guarantee an optimal tour.</p><p><a href="https://github.com/Jhon149/cps3440-delivery-route-optimization/tree/jose-route-optimization">View implementation and tests</a></p></section>
 
-    <div class="cards">
-        <div class="card">
-            <h3>1. Greedy Algorithm</h3>
-            <p>
-                The Nearest Neighbor approach selects the closest
-                unvisited delivery stop until all locations
-                have been visited.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>2. Dijkstra's Algorithm</h3>
-            <p>
-                Dijkstra's algorithm finds shortest paths
-                between connected locations in a road network.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>3. TSP Heuristic</h3>
-            <p>
-                A Traveling Salesperson Problem heuristic
-                attempts to improve the order of delivery stops
-                and reduce the total route distance.
-            </p>
-        </div>
-    </div>
-</section>
-
-<section id="results">
-    <h2>Experiments and Results</h2>
-
-    <div class="note">
-        <p>
-            Our planned experiments will compare total route
-            distance, execution time, and memory usage across
-            different numbers of delivery stops.
-        </p>
-        <p>
-            Actual benchmark tables and graphs will be added
-            after the algorithms are implemented and tested.
-        </p>
-    </div>
-</section>
+<section id="results"><h2>Experiments and Results</h2><div class="note"><p>Java compilation and automated tests passed in GitHub Actions. <a href="https://github.com/Jhon149/cps3440-delivery-route-optimization/actions/runs/47018941935">View verification</a>.</p><p>The benchmark is configured for 5, 10, 20 and 40 stops, 10 warm-up iterations and 30 measured repetitions per strategy, using seed 42. Metrics: optimization runtime and total tour distance. Distance-matrix construction is excluded from timed optimization.</p><p>Measured benchmark results and performance charts are not yet verified; no numerical performance claims are made.</p></div><h3>Limitations</h3><p>The road graph is undirected and does not enforce one-way streets, turns, truck restrictions or live traffic. Routes are educational distance estimates.</p></section>
 
 <section id="team">
     <h2>Our Team</h2>
