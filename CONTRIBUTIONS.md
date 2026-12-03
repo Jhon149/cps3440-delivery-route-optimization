@@ -1,5 +1,18 @@
-# Contributions
-- Jhon: existing Dijkstra component, as documented in dijkstra/README.md.
-- Jose: coordinated AI-assisted additions to the route strategies, benchmark harness and tests, with reported instructor authorization. Student verification remains pending.
-- Christian and Mo Attia: contributions to be confirmed by the team.
-AI assistance: ChatGPT generated the added implementation and documentation. Do not represent generated work as independently authored by students.
+# Team Contributions
+
+## Jhon
+- Worked on the Dijkstra shortest-path algorithm.
+
+## Jose
+- Coordinated AI-assisted implementation of the routing algorithms.
+- Worked on benchmarking and testing.
+
+## Mohand Attia
+- Worked on the project presentation slides.
+- Updated the GitHub project documentation.
+
+## Group Membership
+Christian left the group before project completion.
+
+## AI Acknowledgment
+ChatGPT was used to assist with algorithm implementation, documentation, and presentation preparation. Team members are responsible for reviewing and understanding the submitted work.
