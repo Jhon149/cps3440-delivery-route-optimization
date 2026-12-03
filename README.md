@@ -101,3 +101,24 @@ Official GitHub Pages link will be added after publication.
 ## Conclusion
 
 Our project demonstrates how different algorithms affect delivery distance and execution time. The results show that faster algorithms do not always produce better delivery routes.
+
+## Interactive route map
+
+Open [the offline route viewer](results/route-map.html) in a browser. It compares
+fixed order, nearest neighbor, and 2-opt on the same 10 sampled stops. Scroll to
+zoom, drag to pan, or select another strategy. The road geometry is drawn offline
+without street-name tiles. Each displayed route follows actual Dijkstra graph edges.
+
+To regenerate from the repository root:
+
+```sh
+javac -d build dijkstra/DijkstraRoutes.java src/RouteStrategies.java src/MapDemo.java
+java -cp build MapDemo "path/to/truck-routes.csv"
+```
+
+Optionally append a stop count from 2 to 40. The generator checks that rendered
+path costs equal calculated tour costs. It writes results/route-map.html using
+map-viewer-template.html. The committed example uses Jhon's original 32,939-row
+snapshot with Java Random(42): baseline 248.023 km, nearest neighbor 146.611 km,
+and 2-opt 122.894 km. It is separate from the published cleaned-data benchmarks.
+No runtime comparison is displayed by this map; it demonstrates distances and routes.
