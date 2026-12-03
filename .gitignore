@@ -1,0 +1,5 @@
+build/
+*.class
+*.csv
+!results/*.csv
+.DS_Store
