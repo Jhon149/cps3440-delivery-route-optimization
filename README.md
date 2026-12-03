@@ -6,10 +6,8 @@ Kean University | Analysis of Algorithms
 
 Our project compares different algorithms to find efficient delivery routes using real NYC transportation data. Our goal is to reduce travel distance and understand how algorithm performance changes as the number of delivery stops increases.
 
-## Team Members
+## Presenting Team
 
-- Jhon
-- Christian
 - Mohand Attia
 - Jose
 
